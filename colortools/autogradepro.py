@@ -13,11 +13,11 @@ class AutoGradeProNode:
             "enable_contrast": ("BOOLEAN", {"default": True}),
             "enable_skintone_preserve": ("BOOLEAN", {"default": True}),
             "enable_hdr_enhance": ("BOOLEAN", {"default": False}),
-            "wb_strength": ("FLOAT", {"default": 1.0, "min": 0, "max": 1, "step": 0.01}),
-            "exposure_strength": ("FLOAT", {"default": 1.0, "min": 0, "max": 1, "step": 0.01}),
-            "contrast_strength": ("FLOAT", {"default": 1.0, "min": 0, "max": 1, "step": 0.01}),
-            "skintone_strength": ("FLOAT", {"default": 1.0, "min": 0, "max": 1, "step": 0.01}),
-            "hdr_strength": ("FLOAT", {"default": 0.8, "min": 0, "max": 1, "step": 0.01}),
+            "wb_strength": ("FLOAT", {"default": 0.5, "min": 0, "max": 1, "step": 0.01}),
+            "exposure_strength": ("FLOAT", {"default": 0.5, "min": 0, "max": 1, "step": 0.01}),
+            "contrast_strength": ("FLOAT", {"default": 0.5, "min": 0, "max": 1, "step": 0.01}),
+            "skintone_strength": ("FLOAT", {"default": 0.5, "min": 0, "max": 1, "step": 0.01}),
+            "hdr_strength": ("FLOAT", {"default": 0.2, "min": 0, "max": 1, "step": 0.01}),
         }}
 
     RETURN_TYPES = ("IMAGE",)

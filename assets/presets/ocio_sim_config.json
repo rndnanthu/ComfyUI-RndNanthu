@@ -1,0 +1,28 @@
+{
+  "input_spaces": ["sRGB", "Rec709", "ACEScg"],
+  "log_transforms": {
+    "Alexa_LogC3": {
+      "description": "ARRI Alexa LogC3 (EI 800)",
+      "from_linear": "linear_to_logc3",
+      "to_linear": "logc3_to_linear"
+    },
+    "Canon_Log2": {
+      "description": "Canon Cinema Log 2 (10‑bit code values)",
+      "from_linear": "linear_to_clog2",
+      "to_linear": "clog2_to_linear"
+    },
+    "Sony_SLog3": {
+      "description": "Sony S‑Log3 (based on Cineon‑style gamma) ",
+      "from_linear": "linear_to_slog3",
+      "to_linear": "slog3_to_linear"
+    },
+    "ProRes_Log": {
+      "description": "Apple ProRes Log‑Encoded curve",
+      "from_linear": "linear_to_proreslog",
+      "to_linear": "proreslog_to_linear"
+    }
+  },
+  "default_input_space": "Rec709",
+  "default_log_transform": "Alexa_LogC3"
+}
+

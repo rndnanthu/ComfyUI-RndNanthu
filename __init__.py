@@ -1,7 +1,7 @@
 # © 2025 rndnanthu – Licensed under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/)
 # --- Core Node Imports ---
 from .prompt.PromptGenerator import NODE_CLASS_MAPPINGS as PROMPT_NODES, NODE_DISPLAY_NAME_MAPPINGS as PROMPT_DISPLAY
-from .colortools.log_color_conversion import NODE_CLASS_MAPPINGS as LOG_NODES, NODE_DISPLAY_NAME_MAPPINGS as LOG_DISPLAY
+from .colortools.LogReconstructionNode import NODE_CLASS_MAPPINGS as LOG_NODES, NODE_DISPLAY_NAME_MAPPINGS as LOG_DISPLAY
 from .colortools.ColorGradingNode import NODE_CLASS_MAPPINGS as COLOR_NODES, NODE_DISPLAY_NAME_MAPPINGS as COLOR_DISPLAY
 from .grain.FilmGrain import NODE_CLASS_MAPPINGS as GRAIN_NODES, NODE_DISPLAY_NAME_MAPPINGS as GRAIN_DISPLAY
 
